@@ -133,14 +133,14 @@ If you cannot select the compilers (they are grayed out), you will need to insta
 
 In the start menu, find the Command Prompt. Right-click it and choose "Run as administrator". Then enter the following commands:
 ```bash
-cd C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\amd64
+cd C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\amd64
 notepad vcvars64.bat
 ```
 If it asks you whether to create a new file, say "Yes", paste the following line (adapting the path if needed) and save:
 ```
 CALL "C:\Lasagne\Microsoft SDKs\Windows\v7.1\Bin\SetEnv" /x64
 ```
-If the `vcvars64.bat` file already exists, it's because you installed a full version of MSVC 2011 Professional -- in this case, you probably do not need to change it.
+If the `vcvars64.bat` file already exists, it's because you installed a full version of MSVC 2013 Professional -- in this case, you probably do not need to change it.
 
 Now launch the WinPython command prompt, and enter:
 ```bash
