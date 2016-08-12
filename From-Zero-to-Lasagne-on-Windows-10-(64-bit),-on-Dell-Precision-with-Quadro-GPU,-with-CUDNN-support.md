@@ -16,7 +16,9 @@ This installs the bare minimum needed: A Python distribution including the prere
 For the Python distribution, we chose WinPython, as it can live independently of existing Python installations and comes with all batteries included. Download the latest release of WinPython 3.4 from <http://winpython.github.io/>.
 At the time of writing, this was version 3.4.4.3: [WinPython-64bit-3.4.4.3.exe](https://sourceforge.net/projects/winpython/files/WinPython_3.4/3.4.4.3/WinPython-64bit-3.4.4.3.exe/download) (289 MiB). Note that Theano is not compatible with Python 3.5 under Windows yet.
 
-After downloading, install to a location of your choice. Note - Do NOT install this package in c:\program files.
+After downloading, install to a location of your choice. 
+
+Note - Do NOT install this package in c:\program files.
 
 For the rest of this guide, we assume it has been installed at `C:\Lasagne\WinPython`.
 
